@@ -6,7 +6,15 @@
   <atom:link href="https://willis-strategy.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles, book reviews, and the weekly Defense Dispatch from Willis Strategy Group.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 24 Nov 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
+
+  <item>
+    <title>Defense Dispatch — Issue 12</title>
+    <link>https://willis-strategy.com/insights/defense-dispatch-issue-12.html</link>
+    <guid>https://willis-strategy.com/insights/defense-dispatch-issue-12.html</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Issue 12 — The Connective Tissue, from I/ITSEC 2026: “technology alone does not win conflict,” the gap no model yet closes, the Army’s digital-engineering bet on validation, PEO STRI reorganized and its contract pipeline, and who accredits the experiment.</description>
+  </item>
 
   <item>
     <title>Following the Money: The Senate’s FY2027 Defense Bill</title>

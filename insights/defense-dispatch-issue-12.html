@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<title>Defense Dispatch — Issue 12 | Willis Strategy Group</title>
+<meta name="description" content="Columbus–Chattahoochee Valley Area Defense Dispatch, Issue 12 — The Connective Tissue, reported from I/ITSEC 2026: Army keynotes on readiness over technology, a Joint Staff admission that no model replicates the all-domain fight, the Army Digital Engineering Ecosystem, PEO STRI’s reorganization and contract pipeline, and who accredits the experiment.">
+<meta property="og:title" content="Defense Dispatch — Issue 12 | Willis Strategy Group">
+<meta property="og:description" content="A weekly defense innovation and investment briefing for the Columbus–Fort Benning region.">
+<meta property="og:url" content="https://willis-strategy.com/insights/defense-dispatch-issue-12.html">
+<meta property="og:type" content="article">
+<link rel="alternate" type="application/rss+xml" title="Willis Strategy Group Insights" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B1D33;--navy:#12294A;--steel:#3E5C76;--slate:#8A9BB0;--mist:#DCE3EC;--paper:#F5F7FA;--brass:#C9A227;--brass-dim:#9C7F1E}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'IBM Plex Sans',sans-serif;color:var(--ink);background:var(--paper) !important;line-height:1.7;font-size:17px;color-scheme:light}
+a{color:var(--brass-dim)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+nav{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:64px}
+.mark{font-family:'Archivo',sans-serif;font-weight:800;letter-spacing:.04em;color:#fff;font-size:1.05rem;text-decoration:none}
+.mark span{color:var(--brass)}
+.back{text-decoration:none;font-size:.8rem;font-family:'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#DCE3EC}
+.back:hover{color:var(--brass)}
+.art-head{background:var(--ink);color:#fff;padding:72px 0 56px}
+.wrap{max-width:820px;margin:0 auto;padding:0 24px}
+.kind{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:16px}
+h1{font-family:'Archivo',sans-serif;font-weight:900;font-stretch:78%;line-height:1.02;font-size:clamp(2rem,5.5vw,3.2rem);text-transform:uppercase}
+.subtitle{margin-top:14px;color:var(--mist);font-size:1.05rem;max-width:60ch}
+.issue-line{margin-top:22px;font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--brass);letter-spacing:.1em;text-transform:uppercase;border-top:1px solid rgba(255,255,255,.14);padding-top:20px}
+.issue-line span{color:var(--slate)}
+article{padding:20px 0 40px}
+.lead-tag{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--brass-dim);margin:44px 0 10px}
+h2{font-family:'Archivo',sans-serif;font-weight:800;font-stretch:80%;text-transform:uppercase;font-size:1.5rem;line-height:1.1;margin:6px 0 18px;color:var(--ink)}
+h3{font-family:'Archivo',sans-serif;font-weight:700;font-stretch:85%;font-size:1.1rem;margin:28px 0 10px;color:var(--ink)}
+article p{margin-bottom:20px;color:#3c4f68}
+article ul{margin:0 0 22px 22px;color:#3c4f68}
+article li{margin-bottom:10px;padding-left:4px}
+.section{border-top:1px solid var(--mist);padding-top:8px;margin-top:44px}
+.callout{background:var(--navy);color:#fff;padding:26px 28px;margin:28px 0;border-left:4px solid var(--brass)}
+.callout .c-tag{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin-bottom:10px}
+.callout p{color:var(--mist);margin:0;font-size:.96rem}
+.aud{background:var(--navy);border:1px solid var(--navy);padding:26px 28px;margin:22px 0}
+.aud h3{margin-top:0;color:var(--brass);display:flex;align-items:baseline;gap:10px}
+.aud h3 .num{font-family:'IBM Plex Mono',monospace;font-size:.8rem;color:var(--slate)}
+.aud ul{color:var(--mist)}
+.aud li strong{color:#fff}
+.aud a{color:var(--brass)}
+.aud ul{margin-bottom:0}
+.cal{background:#fff;border:1px solid var(--mist)}
+.cal-row{display:flex;gap:18px;padding:13px 20px;border-bottom:1px solid var(--mist);font-size:.9rem}
+.cal-row:last-child{border-bottom:none}
+.cal-row .d{font-family:'IBM Plex Mono',monospace;font-size:.74rem;letter-spacing:.04em;text-transform:uppercase;color:var(--brass-dim);min-width:118px;flex-shrink:0;padding-top:2px}
+.cal-row .e{color:#3c4f68}
+@media(max-width:560px){.cal-row{flex-direction:column;gap:3px}.cal-row .d{min-width:0}}
+.cal-note{font-size:.82rem;color:var(--slate);margin-top:12px}
+.cta{background:var(--ink);color:#fff;padding:36px 32px;margin:52px 0 0;text-align:center}
+.cta h3{color:#fff;margin-top:0;font-family:'Archivo',sans-serif;font-weight:800;font-stretch:80%;text-transform:uppercase;font-size:1.3rem}
+.cta p{color:var(--mist);max-width:52ch;margin:12px auto 22px;font-size:.96rem}
+.cta a{display:inline-block;background:var(--brass);color:var(--ink);text-decoration:none;font-family:'IBM Plex Mono',monospace;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;padding:15px 30px;font-weight:500}
+.cta p a.sub-link{display:inline;background:none;padding:0;color:var(--brass);font-family:inherit;font-size:inherit;letter-spacing:0;text-transform:none;border-bottom:1px solid rgba(201,162,39,.5)}
+.cta a:hover{background:var(--brass-dim)}
+.src{font-size:.82rem;color:var(--slate)}
+.insight-box{background:#fff;color:var(--ink);border:1px solid var(--mist);padding:26px 28px;margin:22px 0;border-left:4px solid var(--brass)}
+.insight-box h3{color:var(--ink);margin-top:0}
+.insight-box p{color:#3c4f68}
+.insight-box a.readit{display:inline-block;margin-top:6px;font-family:'IBM Plex Mono',monospace;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--brass-dim);text-decoration:none;border-bottom:1px solid rgba(156,127,30,.5)}
+.insight-box .related{margin:14px 0 0;font-size:.88rem}
+.insight-box .related a{color:var(--brass-dim)}
+.insight-box a.readit:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.special{margin-top:16px;font-family:'Archivo',sans-serif;font-weight:700;font-stretch:85%;font-size:1.15rem;color:var(--brass)}
+.intro{font-size:1.1rem;color:var(--steel) !important;border-left:3px solid var(--brass);padding-left:20px;margin-top:40px}
+article blockquote{border-left:3px solid var(--brass);padding:6px 0 6px 22px;margin:4px 0 26px;font-size:1.15rem;color:var(--steel);font-style:italic}
+.callout a{color:var(--brass)}
+.next-up{background:#fff;border:1px solid var(--mist);border-left:4px solid var(--brass);padding:22px 26px;margin:48px 0 0}
+.next-up .c-tag{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-dim);margin-bottom:8px}
+.next-up a{color:var(--brass-dim)}
+.intro a{color:var(--brass-dim)}
+.next-up p{margin:0;color:#3c4f68}
+.disclaimer{font-size:.78rem;color:var(--slate);border-top:1px solid var(--mist);margin-top:44px;padding-top:20px;font-style:italic}
+footer{background:var(--ink);color:var(--slate);padding:28px 0;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.06em;text-align:center}
+
+/* EOA promo bars */
+.eoa-bar{background:var(--brass);color:var(--ink);text-align:center;padding:16px 20px;font-family:'IBM Plex Mono',monospace;font-size:.95rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.6}
+.eoa-bar a{color:var(--ink);text-decoration:none;font-weight:500;border-bottom:1px solid rgba(11,29,51,.45)}
+.eoa-bar a:hover{border-bottom-color:var(--ink)}
+.eoa-bar .eoa-mark{font-family:'Archivo',sans-serif;font-weight:900;letter-spacing:.06em;margin-right:12px;font-size:1.1rem}
+@media(max-width:560px){.eoa-bar{font-size:.78rem;letter-spacing:.08em;padding:13px 14px}}
+</style>
+</head>
+<body>
+
+
+<div class="eoa-bar" role="complementary" aria-label="Contact Willis Strategy Group"><span class="eoa-mark">WSG</span>Defense Business Development &middot; Business Management Consulting &middot; <a href="/#contact" style="white-space:nowrap">Contact WSG &rarr;</a></div>
+<nav>
+  <div class="nav-inner">
+    <a class="mark" href="/">WILLIS <span>STRATEGY</span> GROUP</a>
+    <a class="back" href="/insights/index.html">&larr; Insights</a>
+  </div>
+</nav>
+
+<div class="art-head">
+  <div class="wrap">
+    <p class="kind">Defense Dispatch &middot; Weekly Briefing &middot; Reporting from I/ITSEC 2026</p>
+    <h1>Columbus&ndash;Chattahoochee Valley Area Defense Dispatch</h1>
+    <p class="special">Issue 12 &mdash; The Connective Tissue</p>
+    <p class="subtitle">A weekly briefing for owners, investors, government leaders, and small businesses in the Columbus&ndash;Fort Benning region.</p>
+    <p class="issue-line">Issue 12 &nbsp;&middot;&nbsp; <span>Week of December 7, 2026</span></p>
+  </div>
+</div>
+
+<article>
+  <div class="wrap">
+
+    <p class="intro">This issue is reported from the floor — and from the operations cell — of I/ITSEC 2026, the world’s largest modeling, simulation, and training conference, held in Orlando from November 30 to December 3 with the U.S. Army as host service. Across four days, the enterprise made one enormous bet: that artificial intelligence, digital twins, and synthetic environments will let the force train and test its way to readiness faster than it can build. What follows is what that bet looked like up close — the keynotes that framed it, the panel that admitted its limits, the acquisition machinery now reorganizing to buy it, and, from the WSG desk, the question the whole show kept circling but never quite named.</p>
+
+    <p class="lead-tag">This Week’s Lead</p>
+    <h2>“Technology Alone Does Not Win Conflict”</h2>
+    <p>The Army opened its host year with a keynote that refused to be about technology. Lt. Gen. Edmond “Miles” Brown, acting commander of Army Transformation and Training Command, told a packed room that “technology alone does not win conflict” — and then spent his time on the machinery that turns technology into trained formations. His command, he said, is “the assembly line” that builds the Army; it has cut its headquarters footprint by more than half against the legacy Training and Doctrine Command and Army Futures Command, and it organizes the fight around four elements — convergence, strike, close battle, and endurance. The connective tissue across all of it, he argued, is modeling and simulation and the synthetic data that feed force generation, development, design, and threat integration (<a href="https://www.iitsec.org/-/media/sites/iitsec/showdaily/2026/showdaily_day2_dec1_webversion.pdf" target="_blank" rel="noopener">I/ITSEC Show Daily</a>).</p>
+    <p>The keynotes that followed carried the same refrain. Amy Henninger, the Pentagon’s director of operational test and evaluation, compared the I/ITSEC of 1998 with the 2026 version and landed on a sentence that could serve as this issue’s epigraph: “technology is not the mission; readiness is the mission.” Brandon Tseng, co-founder of Shield AI, made the industry case that simulation and autonomy carry the highest return on investment the department can buy, predicting that “every aspect of military training will become digitized.” And James Ruocco, performing the duties of the Assistant Secretary of War for Acquisition, framed modeling, digital engineering, and model-based engineering as the enablers of acquisition reform, urging the audience to “respond to the urgency of this moment.” Test, autonomy, and acquisition — the three poles the rest of the week orbited around (<a href="https://www.iitsec.org/-/media/sites/iitsec/showdaily/2026/showdaily_day3_dec2_webversion.pdf" target="_blank" rel="noopener">I/ITSEC Show Daily</a>).</p>
+
+    <div class="section">
+      <h2>The Connective Tissue — and the Gap</h2>
+      <p>If one phrase organized the week, it was Brown’s — and he was not the only one to use it. On the Joint Senior Leader Panel, Marine Lt. Gen. Aaron Austin called modeling and simulation “the connective tissue of the force development process,” and asked industry for open architectures and speed. Army Lt. Gen. Michael McCurry, of the Army Futures and Autonomous Systems Command, put the purpose plainly: “we need to train like we fight, and any future fight will be joint and combined.” When two services independently reach for the same metaphor, it stops being a talking point and becomes a thesis: the value is less in any single simulator than in the threads that connect them (<a href="https://www.iitsec.org/-/media/sites/iitsec/showdaily/2026/showdaily_day3_dec2_webversion.pdf" target="_blank" rel="noopener">I/ITSEC Show Daily</a>).</p>
+      <p>Marine Brig. Gen. David Everly, representing the Joint Staff’s training directorate, said what the exhibit floor’s optimism tends to paper over: “there is not one model or simulation that replicates joint all-domain operations.” The enterprise is betting on synthetic environments to prepare for precisely the fight its models cannot yet represent. That gap — between the ambition and the fidelity — is why the disciplines underneath the show matter, and it ran as a quiet counter-melody beneath every AI demonstration on the floor (<a href="https://www.iitsec.org/-/media/sites/iitsec/showdaily/2026/showdaily_day3_dec2_webversion.pdf" target="_blank" rel="noopener">I/ITSEC Show Daily</a>).</p>
+    </div>
+
+    <div class="section">
+      <h2>A Four-Service Refrain</h2>
+      <p>The humility was not confined to one panel. Across the services the message converged. A Navy training commander, Capt. Robert Betts, insisted that “better training is not separate from readiness; it is readiness.” A Marine range director, Col. Drew Nicholson, warned that “simulation will never replace live fire.” Another, Col. Anthony Bariletti, located the Corps’ center of gravity not in any system but in “the strength, character and warfighting spirit of the individual Marine.” And the 2026 I/ITSEC Fellow, Dr. Michael Macedonia — a former Army officer and simulation pioneer — put the same caution in a single line: models “help scope problems, but they are not the solution themselves.” For a conference selling the digital future, it was striking how insistently its leaders pointed back to people (<a href="https://www.iitsec.org/-/media/sites/iitsec/showdaily/2026/showdaily_day4_dec3_webversion.pdf" target="_blank" rel="noopener">I/ITSEC Show Daily</a>).</p>
+    </div>
+
+    <div class="section">
+      <h2>The Army’s Digital Engineering Bet — and Where It Puts Validation</h2>
+      <p>Beneath the keynotes, the Army used its host year to show how it intends to make all this trustworthy. On the conference’s NextTalX stage, the service’s systems-engineering and architecture office walked through the Army Digital Engineering Ecosystem — a federated strategy to connect mission engineering, acquisition, and sustainment through what it calls a “mission integrated digital thread.” The problem it names is mundane and real: today every program buys and manages its own digital-engineering tools, producing redundant licenses, fragmented clouds, and inconsistent security. Rather than force a migration to one monolithic toolset, the Army proposes a thin federated layer on its cArmy cloud — a common registry, open model-exchange standards such as SysML and STEP, and governance that fixes an “authoritative source of truth” for each kind of data rather than for each tool (<a href="https://www.iitsec.org" target="_blank" rel="noopener">I/ITSEC</a>).</p>
+      <p>What should interest this readership is where that briefing placed verification and validation: at the center. The Army’s own picture of digital engineering puts modeling and simulation — “tests, predicts, and reduces risk” — and V&amp;V in the middle of the wheel, because a digital thread is only as good as the confidence you can place in it. That is the same argument this desk has made for years about experimentation, and it is the bridge to this week’s Insights: the more the force decides on the basis of models, the more the credibility of those models matters.</p>
+    </div>
+
+    <div class="section">
+      <p class="lead-tag">Where the Money Is</p>
+      <h2>The Army’s M&amp;S Acquisition Storefront, Reorganized</h2>
+      <p>For the regional businesses this newsletter serves, the most actionable hour of the week was an Army acquisition brief. The Orlando organization long known as PEO STRI — the shop that buys the Army’s simulation and training — has been reorganized under the service’s acquisition-reform push into a “Portfolio Acquisition Executive” for command, control, and counter-command-and-control. That reorganization is itself a story: the Army, and as of April the Marine Corps, is restructuring how it buys modeling and simulation — the very “acquisition transformation” the keynotes kept invoking (<a href="https://www.iitsec.org/-/media/sites/iitsec/showdaily/2026/showdaily_day2_dec1_webversion.pdf" target="_blank" rel="noopener">I/ITSEC Show Daily</a>).</p>
+      <p>The programs on offer are specific and dated. A roughly $250 million other-transaction effort for virtual training software is making awards now through next spring; the Soldier Virtual Trainer and the Army Training Verse are both running open commercial marketplaces a vendor can join today at the Army’s <a href="https://sam.gov/opp/dd14a253c859424aaa7a652f66b09b30/view/" target="_blank" rel="noopener">training and simulation marketplace</a>, and the threat-systems side has three large contracts on the horizon — roughly $450 million to $800 million each — for threat support, specialized simulation, and rapid threat prototyping over the next several fiscal years, all posted through <a href="https://sam.gov" target="_blank" rel="noopener">SAM.gov</a>. One line should catch regional eyes: the Army’s live-range target contract lists Fort Benning among its planned fiscal-2027 delivery orders.</p>
+    </div>
+
+    <div class="section">
+      <p class="lead-tag">WSG Insights</p>
+      <h2>From the Willis Strategy Group Desk</h2>
+      <p>A recurring feature spotlighting our own analysis of the ideas, institutions, and investments shaping landpower. This week: the question the show kept circling but never quite named.</p>
+      <div class="insight-box">
+        <h3>Who Accredits the Experiment?</h3>
+        <p>For four days the enterprise promised to validate artificial intelligence, certify digital twins, and stand in for systems that do not yet exist — all in simulation. The conference chair, Fred Fleury, even named the community’s “duty to keep models accurate.” But no one on the main stage answered the question that promise raises, and it is one this desk has lived: who accredits the experiment? Army regulation already requires that a model or simulation be accredited for its intended use. An experiment, though, is more than its model — it also rests on the scenario it is fought inside, the physical and computational environment it runs on, and the analysis plan that turns its data into findings a commander can trust. Accredit the model and leave the other three to chance, and a perfectly valid simulation can still produce confident nonsense.</p>
+        <p>That is the argument of a framework I co-authored and presented at I/ITSEC in the past: that the whole experiment, not just the model, must be accredited — and that whoever signs that judgment should be both a military professional who understands the fight and a certified modeling-and-simulation professional who understands the tools. The case has only grown more urgent. When a joint-staff general admits no model yet replicates the all-domain fight, and the Army’s own digital-engineering strategy puts verification and validation at its center, the credibility of the entire experiment — not the fidelity of any one tool — is what decisions will turn on.</p>
+        <a class="readit" href="/insights/article-accreditation-framework.html">Read the full framework &rarr;</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="lead-tag">By Audience</p>
+      <h2>What This Week Means for You</h2>
+
+      <div class="aud">
+        <h3><span class="num">01</span> For Business Owners &amp; Small Business</h3>
+        <ul>
+          <li><strong>Two open marketplaces you can join now:</strong> the Soldier Virtual Trainer and Army Training Verse take approved commercial vendors today — start at the Army’s <a href="https://sam.gov/opp/dd14a253c859424aaa7a652f66b09b30/view/" target="_blank" rel="noopener">training and simulation marketplace</a>.</li>
+          <li><strong>Big M&amp;S contracts on the horizon:</strong> the reorganized PEO STRI (now a Portfolio Acquisition Executive) has a ~$250M virtual-software OTA awarding now and threat-systems contracts of roughly $450M–$800M coming over FY27–FY29 — track them on SAM.gov.</li>
+          <li><strong>Build to open standards:</strong> the Army’s Digital Engineering Ecosystem rewards tools that speak SysML and STEP and fit a federated data layer — it is explicitly not forcing a single toolset, so interoperability is the price of entry.</li>
+          <li><strong>An EW on-ramp still open:</strong> the Army SBIR topic CEMA CAMO (signature management / command-post survivability, Phase I up to $300K) closes Jan. 6, 2027 — submit via <a href="https://www.dodsbirsttr.mil/topics-app/" target="_blank" rel="noopener">DSIP</a>.</li>
+        </ul>
+      </div>
+
+      <div class="aud">
+        <h3><span class="num">02</span> For Investors</h3>
+        <ul>
+          <li>The way the services buy M&amp;S is being restructured: both the Army (PAE C2/CC2) and the Marine Corps (PAEMC, stood up in April) have moved to “Portfolio Acquisition Executive” constructs — a consolidation worth watching for who wins the integrator role.</li>
+          <li>Validation is becoming the gate: the Army’s digital-engineering strategy centers on verification, validation, and a governed “authoritative source of truth” — trustworthy, AI-ready data, not just more models, is where value is concentrating.</li>
+          <li>Mind the honest gap: senior leaders openly concede no model yet replicates the joint all-domain fight, which tempers the near-term ceiling on “validate-it-all-in-sim” plays and rewards firms selling fidelity and V&amp;V, not just content.</li>
+        </ul>
+      </div>
+
+      <div class="aud">
+        <h3><span class="num">03</span> For Government &amp; Community Leaders</h3>
+        <ul>
+          <li>Fort Benning appears in the Army’s planned FY2027 live-range target delivery orders — a concrete regional thread in the M&amp;S acquisition pipeline worth tracking.</li>
+          <li>The week’s loudest message was institutional, not technological: “readiness is the mission,” and the training base and workforce behind it are the region’s stake in this enterprise.</li>
+          <li>The Future Ground Maneuver Summit comes to the Columbus Convention Center March 30–31, 2027, with WSG’s Chris Willis facilitating an innovation panel; I/ITSEC returns (Navy/USMC host) Nov. 29–Dec. 3, 2027.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <p class="lead-tag">On the Calendar</p>
+      <h2>Dates to Watch</h2>
+      <div class="cal">
+        <div class="cal-row"><span class="d">Through Jan. 6, 2027</span><span class="e"><a href="https://armysbir.army.mil/topics/cema-camo/" target="_blank" rel="noopener">Army SBIR: CEMA CAMO</a> (EW signature management / command-post survivability; Phase I up to $300K; via DSIP).</span></div>
+        <div class="cal-row"><span class="d">Jan. 6–9, 2027</span><span class="e">CES 2027, Las Vegas, NV — Army FUZE xTech runs xTech|Live at CES.</span></div>
+        <div class="cal-row"><span class="d">Feb. 1–5, 2027</span><span class="e">Army “electromagnetic unreliability” test event, Dugway Proving Ground, UT (via testrange.army.mil).</span></div>
+        <div class="cal-row"><span class="d">Feb. 14–19, 2027</span><span class="e"><a href="https://www.cmi2.org/dd-roid-rfi-27-01" target="_blank" rel="noopener">ROID “DIRT Days” 27-01</a>, Camp Blanding Joint Training Center, FL — contested-logistics validation event.</span></div>
+        <div class="cal-row"><span class="d">Feb. 23–24, 2027</span><span class="e">Chattahoochee Valley–Fort Benning AUSA Chapter Industry Day, Columbus Convention Center.</span></div>
+        <div class="cal-row"><span class="d">Mar. 16–18, 2027</span><span class="e">AUSA Global Force Symposium &amp; Exposition, Huntsville, AL.</span></div>
+        <div class="cal-row"><span class="d">Mar. 30–31, 2027</span><span class="e"><a href="https://www.idga.org/events-future-ground-maneuver-summit/index" target="_blank" rel="noopener">Future Ground Maneuver Summit</a>, Columbus Convention Center — WSG’s Chris Willis facilitating an innovation panel.</span></div>
+        <div class="cal-row"><span class="d">Apr. 20–23, 2027</span><span class="e">Department of the Air Force Modeling, Simulation &amp; Analysis Summit, Orlando, FL.</span></div>
+        <div class="cal-row"><span class="d">Nov. 29–Dec. 3, 2027</span><span class="e">I/ITSEC 2027, Orlando, FL — Navy &amp; Marine Corps host service; theme “Training Without Limits.”</span></div>
+      </div>
+      <p class="cal-note">Small-business resources: <a href="https://armysbir.army.mil/topics/cema-camo/" target="_blank" rel="noopener">Army SBIR (CEMA CAMO)</a> &middot; <a href="https://www.xtech.army.mil" target="_blank" rel="noopener">Army FUZE xTech</a> &middot; <a href="https://www.dodsbirsttr.mil/topics-app/" target="_blank" rel="noopener">DoD SBIR/STTR (DSIP)</a> &middot; <a href="https://usarmymarketplace.army.mil" target="_blank" rel="noopener">Army Training &amp; Sim Marketplace</a> &middot; M&amp;S credential: <a href="https://www.ntsa.org/cmsp" target="_blank" rel="noopener">NTSA CMSP</a>.</p>
+    </div>
+
+    <div class="cta">
+      <h3>Talk to Willis Strategy Group</h3>
+      <p>Trying to get onto the Army’s training-and-simulation marketplace, position for a PEO STRI / PAE C2/CC2 opportunity, build to the Army’s digital-engineering standards, or make sense of what the M&amp;S enterprise means for your business? Email Willis Strategy Group at management@willis-strategy.com, and follow our commentary on Substack at <a href="https://substack.com/@crw91" target="_blank" rel="noopener" class="sub-link">@crw91</a>.</p>
+      <a href="mailto:management@willis-strategy.com">Email WSG</a>
+    </div>
+
+    <p class="disclaimer">The Defense Dispatch summarizes publicly reported information for general awareness and is not legal, financial, or investment advice. Conference remarks are attributed to the speakers and the NTSA I/ITSEC Show Daily; program values, contract vehicles, and dates are planning estimates drawn from an Army industry briefing and are pre-award and subject to change. Verify against the primary source — SAM.gov and the responsible program office — before acting.</p>
+
+  </div>
+</article>
+
+
+
+
+
+
+
+
+
+
+
+<div class="eoa-bar" role="complementary" aria-label="EOA apps"><span class="eoa-mark">EOA</span><a href="https://apps.apple.com/us/app/eoa-biz-card/id6777495416">Biz Card</a> &middot; <a href="https://apps.apple.com/us/app/eoa-golf-score/id6787138366">Golf Score</a> &middot; No accounts, no tracking &middot; <a href="https://willis-strategy.com/eoa">All apps &rarr;</a></div>
+<footer>&copy; 2026 WILLIS STRATEGY GROUP, LLC &middot; COLUMBUS, GA</footer>
+
+</body>
+</html>

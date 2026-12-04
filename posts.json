@@ -1,9 +1,20 @@
 [
   {
     "type": "dispatch",
+    "date": "2026-12-07",
+    "href": "/insights/defense-dispatch-issue-12.html",
+    "tag": "New · Weekly Briefing",
+    "title": "Defense Dispatch",
+    "blurb": "Issue 12 — The Connective Tissue, from I/ITSEC 2026: “technology alone does not win conflict,” the gap no model yet closes, the Army’s digital-engineering bet on validation, PEO STRI reorganized and its contract pipeline, and who accredits the experiment.",
+    "cta": "Read Issue 12 →",
+    "issueLabel": "Issue 12",
+    "issueDate": "Week of December 7, 2026"
+  },
+  {
+    "type": "dispatch",
     "date": "2026-11-23",
     "href": "/insights/defense-dispatch-issue-10.html",
-    "tag": "New · Weekly Briefing",
+    "tag": "Weekly Briefing",
     "title": "Defense Dispatch",
     "blurb": "Issue 10 — Smarter, Not Smaller: autonomy reinvents combined arms, an 18-drone swarm launched from a robot in Germany, a 128-hour path from commercial tech to Army contract, I/ITSEC in Orlando, and why drones don’t shrink the battalion.",
     "cta": "Read Issue 10 →",
@@ -126,13 +137,12 @@
     "type": "article",
     "date": "2026-11-24",
     "featured": false,
-    "homeBanner": true,
     "kind": "Budget Analysis",
     "href": "/insights/analysis-fy27-senate-defense-appropriations.html",
     "title": "Following the Money: The Senate’s FY2027 Defense Bill",
     "blurb": "The Senate’s FY2027 defense bill bets big on autonomy and the counter-drone fight, reindustrializes munitions, consolidates sprawling C2 accounts, keeps faith with the close fight, and starts paying for the training base. What it signals for the maneuver force and this region.",
     "meta": "NOV 2026 · SENATE APPROPRIATIONS",
-    "tag": "New · From the WSG Desk · Budget Analysis",
+    "tag": "From the WSG Desk · Budget Analysis",
     "bannerTitle": "Following the Money",
     "bannerBlurb": "What the Senate’s FY2027 defense bill signals for the maneuver force — autonomy and counter-drone bets, cheaper munitions at scale, a leaner C2 portfolio, and the training base behind it all.",
     "cta": "Read the Analysis →"
