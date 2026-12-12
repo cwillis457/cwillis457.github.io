@@ -6,7 +6,15 @@
   <atom:link href="https://willis-strategy.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles, book reviews, and the weekly Defense Dispatch from Willis Strategy Group.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
+
+  <item>
+    <title>Defense Dispatch — Issue 13</title>
+    <link>https://willis-strategy.com/insights/defense-dispatch-issue-13.html</link>
+    <guid>https://willis-strategy.com/insights/defense-dispatch-issue-13.html</guid>
+    <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Issue 13 — The Demand Side: robots for the last mile tested in Hawaii and put on contract, a simulator bolted inside the Bradley, the Pentagon’s “Innovation Insertion Increment” to fund adoption, and Columbus building the workforce to land the factory.</description>
+  </item>
 
   <item>
     <title>Defense Dispatch — Issue 12</title>

@@ -1,9 +1,20 @@
 [
   {
     "type": "dispatch",
+    "date": "2026-12-14",
+    "href": "/insights/defense-dispatch-issue-13.html",
+    "tag": "New · Weekly Briefing",
+    "title": "Defense Dispatch",
+    "blurb": "Issue 13 — The Demand Side: robots for the last mile tested in Hawaii and put on contract, a simulator bolted inside the Bradley, the Pentagon’s “Innovation Insertion Increment” to fund adoption, and Columbus building the workforce to land the factory.",
+    "cta": "Read Issue 13 →",
+    "issueLabel": "Issue 13",
+    "issueDate": "Week of December 14, 2026"
+  },
+  {
+    "type": "dispatch",
     "date": "2026-12-07",
     "href": "/insights/defense-dispatch-issue-12.html",
-    "tag": "New · Weekly Briefing",
+    "tag": "Weekly Briefing",
     "title": "Defense Dispatch",
     "blurb": "Issue 12 — The Connective Tissue, from I/ITSEC 2026: “technology alone does not win conflict,” the gap no model yet closes, the Army’s digital-engineering bet on validation, PEO STRI reorganized and its contract pipeline, and who accredits the experiment.",
     "cta": "Read Issue 12 →",
