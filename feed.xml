@@ -6,7 +6,23 @@
   <atom:link href="https://willis-strategy.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles, book reviews, and the weekly Defense Dispatch from Willis Strategy Group.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+
+  <item>
+    <title>Book Review: The Strategist — Eliot A. Cohen</title>
+    <link>https://willis-strategy.com/insights/review-the-strategist.html</link>
+    <guid>https://willis-strategy.com/insights/review-the-strategist.html</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Seven deceptively plain questions, a deliberately narrow definition of strategy, and a book built around failure rather than triumph — Cohen’s case that strategy is a liberal art, and an essential leader-development read.</description>
+  </item>
+
+  <item>
+    <title>Project Agincourt and the Autonomous Warfare Command</title>
+    <link>https://willis-strategy.com/insights/analysis-project-agincourt-opportunities.html</link>
+    <guid>https://willis-strategy.com/insights/analysis-project-agincourt-opportunities.html</guid>
+    <pubDate>Wed, 16 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Where the opportunities are for industry: the “Elite 8” Drone Dominance lines behind the FY27 request — counter-drone and maritime autonomy on top — the Gauntlet on-ramp, the two DRPM doors, and why to position during the continuing resolution.</description>
+  </item>
 
   <item>
     <title>Defense Dispatch — Issue 13</title>

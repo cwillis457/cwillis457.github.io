@@ -145,6 +145,26 @@
     "issueDate": "Week of September 21, 2026"
   },
   {
+    "type": "review",
+    "date": "2026-12-17",
+    "featured": false,
+    "kind": "Book Review",
+    "href": "/insights/review-the-strategist.html",
+    "title": "The Strategist — Eliot A. Cohen",
+    "blurb": "Seven deceptively plain questions, a deliberately narrow definition of strategy, and a book built around failure rather than triumph — Cohen’s case that strategy is a liberal art, and an essential leader-development read.",
+    "meta": "2026 · PRINCETON UP · 312 PP"
+  },
+  {
+    "type": "article",
+    "date": "2026-12-16",
+    "featured": false,
+    "kind": "Analytical Brief",
+    "href": "/insights/analysis-project-agincourt-opportunities.html",
+    "title": "Project Agincourt and the Autonomous Warfare Command",
+    "blurb": "Where the opportunities are for industry: the “Elite 8” Drone Dominance lines behind the FY27 request — counter-drone and maritime autonomy on top — the Gauntlet on-ramp, the two DRPM doors, and why to position during the continuing resolution.",
+    "meta": "DEC 2026 · OPEN-SOURCE BRIEF"
+  },
+  {
     "type": "article",
     "date": "2026-11-24",
     "featured": false,
