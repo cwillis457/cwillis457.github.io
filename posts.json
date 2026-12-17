@@ -147,7 +147,7 @@
   {
     "type": "review",
     "date": "2026-12-17",
-    "featured": false,
+    "featured": true,
     "kind": "Book Review",
     "href": "/insights/review-the-strategist.html",
     "title": "The Strategist — Eliot A. Cohen",
@@ -157,7 +157,7 @@
   {
     "type": "article",
     "date": "2026-12-16",
-    "featured": false,
+    "featured": true,
     "kind": "Analytical Brief",
     "href": "/insights/analysis-project-agincourt-opportunities.html",
     "title": "Project Agincourt and the Autonomous Warfare Command",
@@ -191,7 +191,7 @@
   {
     "type": "review",
     "date": "2026-10-16",
-    "featured": true,
+    "featured": false,
     "kind": "Book Review",
     "href": "/insights/review-damn-fine-soldiers.html",
     "title": "Damn Fine Soldiers — Scott Rutter & Matt Paul",
@@ -211,7 +211,7 @@
   {
     "type": "review",
     "date": "2026-09-24",
-    "featured": true,
+    "featured": false,
     "kind": "Report Review",
     "href": "/insights/review-mwi-pacific-papers.html",
     "title": "The MWI Pacific Papers",
