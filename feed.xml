@@ -6,7 +6,15 @@
   <atom:link href="https://willis-strategy.com/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Articles, book reviews, and the weekly Defense Dispatch from Willis Strategy Group.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 12:00:00 GMT</lastBuildDate>
+
+  <item>
+    <title>Defense Dispatch — Issue 14</title>
+    <link>https://willis-strategy.com/insights/defense-dispatch-issue-14.html</link>
+    <guid>https://willis-strategy.com/insights/defense-dispatch-issue-14.html</guid>
+    <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+    <description>Issue 14 — Standing Up the Buyer: missions, not machines; a four-star Autonomous Warfare Command and its “Elite 8” buy list; a 180-day path from need to contract; Army test ranges open in 30 days; record defense-tech funding; and a howitzer line in Opelika.</description>
+  </item>
 
   <item>
     <title>Book Review: The Strategist — Eliot A. Cohen</title>
