@@ -1,9 +1,20 @@
 [
   {
     "type": "dispatch",
+    "date": "2027-01-04",
+    "href": "/insights/defense-dispatch-issue-15.html",
+    "tag": "New · Weekly Briefing",
+    "title": "Defense Dispatch",
+    "blurb": "Issue 15 — Rehearsing Victory: the war colleges told to grade on wargames, a cyber strategy that buys outcomes, one operator for a whole drone fleet and the Army’s common-control RFI, new defense entrants rebounding, the first M1E3 Abrams prototype, and Columbus building its tech-talent bench.",
+    "cta": "Read Issue 15 →",
+    "issueLabel": "Issue 15",
+    "issueDate": "Week of January 4, 2027"
+  },
+  {
+    "type": "dispatch",
     "date": "2026-12-21",
     "href": "/insights/defense-dispatch-issue-14.html",
-    "tag": "New · Weekly Briefing",
+    "tag": "Weekly Briefing",
     "title": "Defense Dispatch",
     "blurb": "Issue 14 — Standing Up the Buyer: missions, not machines; a four-star Autonomous Warfare Command and its “Elite 8” buy list; a 180-day path from need to contract; Army test ranges open in 30 days; record defense-tech funding; and a howitzer line in Opelika.",
     "cta": "Read Issue 14 →",
